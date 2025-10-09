@@ -1,22 +1,117 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Циан</title>
     <link rel="stylesheet" href="style.css">
-</head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
 <body>
-    <div class="card">
-    <img src="images/kingston.webp" class="card-img-top" alt="...">
-    <div class="card-body">
-        <h5 class="card-title">Kingston KC3000 M.2 PCI-E 4.0 (SKC3000S/1024G)</h5>
-        <p class="card-text">Этот диск обладает объемом 1 ТБ, что позволяет хранить большое количество файлов без проблем с пространством на диске.
-Скорость чтения и записи Kingston KC3000 M.2 PCI-E 4.0 (SKC3000S/1024G) составляет 7000 и 6000 Мб/с соответственно, что делает его одним из самых быстрых SSD-дисков на рынке. Кроме того, этот диск имеет максимальную скорость случайной записи блоками 4Кб - 1000000 IOPS, что обеспечивает высокую производительность при работе с большими объемами данных.</p>
-        <p class="card-price">Цена: 9000₽</p>
-    <a href="#" class="btn btn-primary">Добавить в корзину</a>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Магазин цифровой техники</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="#">Каталог</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Меню
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Компьютеры</a></li>
+                  <li><a class="dropdown-item" href="#">Ноутбуки</a></li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex" role="button">
+              <button class="btn btn-outline-primary" type="submit">Войти</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+      <!-- end of navbar  -->
+       <!-- карусель -->
+       <div id="carouselExampleIndicators" class="carousel slide w-100 h-25">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner" >
+          <div class="carousel-item active">
+            <img src="images/B6izB00HN7Y.jpg" class="d-block w-100 h-25" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="images/N2l_r-9ZPWQ-4072552075.jpg" class="d-block w-100" alt="...">
+          </div>
+          <div class="carousel-item">
+            <img src="images/U9FMOfbghM0-3883764145.jpg" class="d-block w-100" alt="...">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <!-- конец карусели  -->
+       <hr class="text-primary">
+      <!-- О нас  -->
+      <div class="container align-items-center">
+        <h1 class="text-center fs-3">О нас</h1>
+        <p class="text-center fs-5">Мы — команда профессионалов в сфере недвижимости, стремящаяся сделать процесс покупки, продажи и аренды жилья максимально простым и удобным для наших клиентов. Наша компания основана на принципах доверия, прозрачности и высококачественного обслуживания.</p>
+        <p class="text-center fs-5">Мы верим, что каждый человек заслуживает комфортного и безопасного жилья. Наша миссия — помочь вам найти идеальное место для жизни или выгодно продать вашу недвижимость, предоставляя экспертные консультации и поддержку на каждом этапе.</p>
+      </div>
+      <hr class="text-primary">
+      <!-- Конец -->
+      <br> <br>
+      <!-- Карточка  -->
+       <div class="card">
+        <img src="images/kingston.webp" class="card-img-top" alt="...">
+        <div class="card-body">
+            <h5 class="card-title">Kingston KC3000 M.2 PCI-E 4.0 (SKC3000S/1024G)</h5>
+            <p class="card-text">Этот диск обладает объемом 1 ТБ, что позволяет хранить большое количество файлов без проблем с пространством на диске.
+    Скорость чтения и записи Kingston KC3000 M.2 PCI-E 4.0 (SKC3000S/1024G) составляет 7000 и 6000 Мб/с соответственно, что делает его одним из самых быстрых SSD-дисков на рынке. Кроме того, этот диск имеет максимальную скорость случайной записи блоками 4Кб - 1000000 IOPS, что обеспечивает высокую производительность при работе с большими объемами данных.</p>
+            <p class="card-price">Цена: 9000₽</p>
+            <a href="#" class="btn btn-primary">Добавить в корзину</a>
+        </div>
     </div>
-    </div>
+    <!-- Конец -->
+    <br> <br>
+      <!-- footer -->
+        <footer class="row row-cols-1 row-cols-sm-2 row-cols-md-5  border-top">
+           <div class="col mb-3">
+              <p class="text-body-secondary">© 2025</p> </div> <div class="col mb-3"></div> 
+              <div class="col mb-3"> <h5>Компания</h5> <ul class="nav flex-column"> 
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">О Компании</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Новости</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Вакансии</a></li>
+                </ul> 
+              </div>
+               <div class="col mb-3">  <h5>Покупателям</h5> <ul class="nav flex-column"></ul>
+                 <ul class="nav flex-column">
+                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Как оформить заказ</a></li>
+                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Способы оплаты</a></li>
+                     <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Кредиты</a></li>
+                       </div>
+                        <div class="col mb-3"> <br>
+                       <ul class="nav flex-column"> 
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Юридическим лицам</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Проверка счета</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Корпоративные отделы</a></li>
+                       </ul> 
+                        </div>
+        </footer> 
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
